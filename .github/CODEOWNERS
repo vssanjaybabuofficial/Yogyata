@@ -1,0 +1,8 @@
+# Changes to the security checks need the owner's approval.
+/.github/                 @vssanjaybabuofficial
+/scripts/                 @vssanjaybabuofficial
+/.gitignore               @vssanjaybabuofficial
+/.gitleaks.toml           @vssanjaybabuofficial
+/.gitleaksignore          @vssanjaybabuofficial
+/.pre-commit-config.yaml  @vssanjaybabuofficial
+/SECURITY.md              @vssanjaybabuofficial

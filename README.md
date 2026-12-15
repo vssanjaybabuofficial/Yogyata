@@ -60,3 +60,4 @@ An end-to-end, AI-powered recruitment and onboarding platform designed to stream
 1. Clone the repository to your local development environment.
 2. Refer to the **Issues** or **Projects** board for assigned Phase 1 deliverables.
 3. Adhere to standard branch naming conventions (`feature/<task-name>`) and submit a Pull Request for peer review prior to merging.
+4. Never commit `.env` files, keys or real candidate data. Set up the local checks described in [SECURITY.md](SECURITY.md) before your first commit.
